@@ -1,43 +1,50 @@
+/* Root Values */
 :root {
-    --main-color-black: #271033;
+    --neutral-900: #271033;
     --accent-green: #4a7c59;
     --accent-yellow: #fffd82;
     --accent-blue: #6564db;
-    --background-color: #a1d2ce;
+    --bg-color: #a1d2ce;
 }
 
-/* Andy Bell's CSS Reset */
+/* Reset By Andy Bell */
+
 *,
 *::before,
 *::after {
-    box-sizing: border.
+    box-sizing: border-box;
 }
 
 body,
 h1,
 h2,
-h3,
-h4,
+h3, 
+h4, 
 p,
 figure,
 blockquote,
 dl,
 dd {
     margin: 0;
+    padding: 0;
 }
 
-ul[role = 'list'],
-ol[role = 'list'] {
-    list-style: none;
+ul[role='list'],
+ol[role='list'] {
+  list-style: none;
 }
 
 html:focus-within {
     scroll-behavior: smooth;
 }
 
+html, 
 body {
-    min-height: 100vh;
-    text-rendering: optimize-speed;
+    height: 100%;
+}
+
+body {
+    text-rendering: optimizeSpeed;
     line-height: 1.5;
 }
 
@@ -46,12 +53,13 @@ a:not([class]) {
 }
 
 img,
-picture {
+picture,
+svg {
     max-width: 100%;
     display: block;
 }
 
-input,
+input, 
 button,
 textarea,
 select {
@@ -62,17 +70,18 @@ select {
     html:focus-within {
         scroll-behavior: auto;
     }
+
     *,
     *::before,
     *::after {
-        animation-duration: 0.1ms !important;
+        animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
-        transition-duration: 0.1ms !important;
+        transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
     }
 }
 
 body {
-    background-color: var(--background-color);
-    color: var(--main-color-black);
+    background-color: var(--bg-color);
+    color: var(--neutral-900);
 }
